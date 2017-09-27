@@ -1,7 +1,7 @@
 # API Reference
 
-* [World]()
-* [Karel]()
+* [World](https://github.com/cpiehl/pykarel/wiki/Documentation#world)
+* [Karel](https://github.com/cpiehl/pykarel/wiki/Documentation#karel)
 
 ## World
 
