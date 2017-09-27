@@ -40,7 +40,7 @@
 
 > The constructor takes three integer arguments and creates a new robot at the given x- and y-coordinates, facing the given _direction_.  If present, the integer _beepers_ sets the inital number of beepers in the robot's beeper storage.
 >
-> See also: [Directions](https://github.com/cpiehl/pykarel/wiki/API-Reference/#karelnorth-karelwest-karelsouth-kareleast)
+> See also: [Directions](https://github.com/cpiehl/pykarel/wiki/API-Reference#karelnorth-karelwest-karelsouth-kareleast)
 
 ### Actions
 
