@@ -96,7 +96,22 @@ while True:
 ```
 
 ## Roomba Beeper Vacuum
-Fully cleans a room of all beepers, then returns to its starting position.
+Fully cleans a room of all beepers, then returns to its starting position.  Expects to start anywhere along the North wall.
+```
+#▼####################
+#   o           o    #
+#   oo   o           #
+#          o        o#
+#    o               #
+#    o               #
+#                    #
+#     o       o      #
+#         o         o#
+#         o          #
+# ooooo              #
+#o             o     #
+######################
+```
 ```python
 import Karel
 
