@@ -1,7 +1,7 @@
-* [Maze Solver](https://github.com/cpiehl/pykarel/wiki#maze-solver)
-* [Multiple Robots](https://github.com/cpiehl/pykarel/wiki#multiple-robots)
-* [Roomba Beeper Vacuum](https://github.com/cpiehl/pykarel/wiki#roomba-beeper-vacuum)
-* [Snake](https://github.com/cpiehl/pykarel/wiki#snake)
+* [Maze Solver](https://github.com/cpiehl/pykarel/wiki/Examples#maze-solver)
+* [Multiple Robots](https://github.com/cpiehl/pykarel/wiki/Examples#multiple-robots)
+* [Roomba Beeper Vacuum](https://github.com/cpiehl/pykarel/wiki/Examples#roomba-beeper-vacuum)
+* [Snake](https://github.com/cpiehl/pykarel/wiki/Examples#snake)
 
 ## Maze Solver
 Solves a maze using the left-turn-only method.  Expects maze to have a single entrance at the top and a single exit at the bottom.
