@@ -159,7 +159,7 @@ karel.turnleft()
 ```
 
 ## Snake
-Hacked together emulation the game Snake using Karels as the tail.
+Hacked together emulation of the game Snake using Karels as the tail.
 ```python
 import Karel
 import random
