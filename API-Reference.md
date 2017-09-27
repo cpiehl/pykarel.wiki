@@ -1,7 +1,6 @@
-# API Reference
-
-* [World](https://github.com/cpiehl/pykarel/wiki/Documentation#world)
-* [Karel](https://github.com/cpiehl/pykarel/wiki/Documentation#karel)
+* [World](https://github.com/cpiehl/pykarel/wiki/API-Reference#world)
+* [Karel](https://github.com/cpiehl/pykarel/wiki/API-Reference#karel)
+    * [Karel Actions]()
 
 ## World
 
