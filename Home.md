@@ -5,5 +5,5 @@
 * [Introduction](https://github.com/cpiehl/pykarel/blob/master/README.md#introduction)
 * [Getting Started](https://github.com/cpiehl/pykarel/blob/master/README.md#getting-started)
 * [API Reference](https://github.com/cpiehl/pykarel/wiki/API-Reference)
-* Examples
+* [Examples](https://github.com/cpiehl/pykarel/wiki/Examples)
 * Suggested Problems
